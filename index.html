@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研英语一 · 作文模板手册（2027）｜图画·图表·图文·书信·通知</title>
+<meta name="description" content="考研英语一大作文（图画/图表/图文结合/材料）与小作文（书信/通知/备忘录）基础版+进阶版模板手册，含背诵口诀、示例范文、语料库与冲刺计划。">
+<style>
+:root{
+  --paper:#f5f1e7; --card:#fffdf6; --card-2:#fbf7ec;
+  --ink:#2b2926; --ink-2:#5f584c; --ink-3:#8a8172;
+  --line:#e3dac4; --line-2:#efe8d5;
+  --navy:#1f3550; --navy-2:#33506f;
+  --cinnabar:#b23a26; --gold:#a4833f; --jade:#35685a;
+  --slot-bg:#fdf1dc; --slot-line:#c98d3f; --slot-ink:#7a4c10;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  --en-serif:Georgia,"Times New Roman","Charter","Bitstream Charter",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.75;font-size:15.5px}
+a{color:var(--navy-2)}
+::selection{background:#e8d9b8}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(155deg,#14263a 0%,#1e3a55 55%,#2a4a66 100%);color:#f2e9d5;position:relative;overflow:hidden}
+.hero::after{content:"研";position:absolute;right:-30px;top:-70px;font-family:var(--serif);font-size:340px;opacity:.05;pointer-events:none}
+.hero-in{max-width:1180px;margin:0 auto;padding:52px 24px 46px;position:relative;z-index:1}
+.hero .kicker{font-size:.82rem;letter-spacing:.35em;color:#d8b878;text-transform:uppercase}
+.hero h1{font-family:var(--serif);font-size:clamp(28px,4.2vw,44px);margin:.35em 0 .3em;font-weight:700;letter-spacing:.04em}
+.hero h1 em{font-style:normal;color:#e8c98c}
+.hero .sub{color:#c9d4de;max-width:760px;font-size:.98rem}
+.count{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.count .cbox{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:10px 20px;min-width:92px;text-align:center}
+.count .cbox b{display:block;font-family:var(--en-serif);font-size:1.9rem;line-height:1.2;color:#f5e6c4}
+.count .cbox span{font-size:.74rem;color:#b9c6d3;letter-spacing:.12em}
+.count .clabel{color:#b9c6d3;font-size:.8rem;align-self:center;line-height:1.5}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:30px 20px 90px;display:grid;grid-template-columns:242px minmax(0,1fr);gap:36px;align-items:start}
+aside{position:sticky;top:18px}
+.nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 12px;box-shadow:0 2px 10px rgba(60,45,20,.05)}
+.nav .nt{font-size:.74rem;letter-spacing:.22em;color:var(--ink-3);padding:2px 8px 8px;border-bottom:1px solid var(--line-2);margin-bottom:6px}
+.nav a{display:block;padding:6px 10px;border-radius:7px;color:var(--ink-2);text-decoration:none;font-size:.9rem;border-left:3px solid transparent}
+.nav a:hover{background:var(--card-2);color:var(--navy)}
+.nav a.on{background:#f0e7cf;color:var(--navy);border-left-color:var(--cinnabar);font-weight:600}
+.nav .grp{font-size:.72rem;color:var(--ink-3);padding:10px 10px 2px;letter-spacing:.15em}
+.mnav{display:none}
+
+main{min-width:0}
+section.sec{margin-bottom:54px;scroll-margin-top:20px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.seal{flex:0 0 auto;width:46px;height:46px;background:var(--cinnabar);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.45rem;border-radius:7px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.32),0 3px 8px rgba(150,40,20,.25);transform:rotate(-3deg)}
+.sec-head h2{font-family:var(--serif);font-size:1.55rem;margin:0;letter-spacing:.05em}
+.sec-head .en{margin-left:auto;font-size:.7rem;letter-spacing:.25em;color:var(--ink-3);text-transform:uppercase}
+.sec-sub{color:var(--ink-2);margin:2px 0 18px 60px;font-size:.92rem}
+.sec-sub b{color:var(--cinnabar)}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:22px;box-shadow:0 2px 12px rgba(60,45,20,.05);overflow:hidden}
+.card-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 18px 12px;border-bottom:1px solid var(--line-2);background:linear-gradient(180deg,#fdfaf1,#fbf6ea)}
+.card-head h3{margin:0;font-family:var(--serif);font-size:1.12rem;letter-spacing:.03em}
+.card-head .tabs{margin-left:auto;display:flex;gap:6px}
+.tab{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:4px 14px;font-size:.83rem;cursor:pointer;font-family:inherit}
+.tab.on-basic.on{background:var(--jade);border-color:var(--jade);color:#fff}
+.tab.on-adv.on{background:var(--cinnabar);border-color:var(--cinnabar);color:#fff}
+.card-body{padding:16px 18px 18px}
+.panel.is-hidden{display:none}
+@media print{.panel.is-hidden{display:block}}
+.badge{display:inline-block;font-size:.72rem;padding:2px 9px;border-radius:999px;border:1px solid;letter-spacing:.08em}
+.b-basic{color:var(--jade);background:#edf4ef;border-color:#b9d4c6}
+.b-adv{color:var(--cinnabar);background:#faece6;border-color:#e4b9a9}
+.b-opt{color:var(--gold);background:#f7f0dd;border-color:#dcc58f}
+.b-star{color:#fff;background:var(--cinnabar);border-color:var(--cinnabar)}
+
+/* ---------- flow diagram ---------- */
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card-2);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:10px 0 14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.84rem;white-space:nowrap}
+.step b{color:var(--navy);font-weight:700}
+.step.skey{border-color:#e0bd83;background:#fdf7ea}
+.arrow{color:var(--gold);font-size:.8rem}
+.flow .flabel{font-size:.74rem;color:var(--ink-3);letter-spacing:.1em;margin-right:4px}
+
+/* ---------- sentence rows ---------- */
+.sen{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;padding:9px 8px;border-radius:8px;align-items:start}
+.sen:nth-child(odd){background:#fcf9f0}
+.sen-no{width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;font-family:var(--en-serif);margin-top:3px}
+.panel.adv .sen-no{background:var(--cinnabar)}
+.sen-en{font-family:var(--en-serif);font-size:1.02rem;color:#24384f;line-height:1.6}
+.sen-en .slot{background:var(--slot-bg);border-bottom:2px dashed var(--slot-line);color:var(--slot-ink);padding:0 6px;border-radius:4px;font-weight:700;font-style:normal}
+.sen-cn{grid-column:2;font-size:.86rem;color:var(--ink-2);margin-top:-4px;padding-bottom:6px;border-bottom:1px dashed #efe8d5}
+.sen-cn .hint{color:var(--cinnabar);font-weight:600}
+.copy{grid-column:3;grid-row:1;border:1px solid var(--line);background:#fff;color:var(--ink-3);border-radius:6px;font-size:.72rem;padding:2px 8px;cursor:pointer;font-family:inherit;margin-top:2px}
+.copy:hover{color:var(--navy);border-color:var(--gold)}
+body.hide-cn .sen-cn{display:none}
+body.hide-en .sen-en{display:none}
+body.hide-cn .sen{grid-template-columns:26px minmax(0,1fr) auto}
+
+/* ---------- boxes ---------- */
+.mnem{border-left:4px solid var(--gold);background:#faf4e3;border-radius:0 10px 10px 0;padding:10px 16px;margin:14px 0;font-size:.94rem}
+.mnem b{color:var(--gold)}
+.mnem .say{font-family:var(--serif);font-size:1.05rem;color:var(--navy)}
+.tip{border:1px dashed #cdd8c4;background:#f6faf4;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:.9rem;color:#4a5543}
+.tip b{color:var(--jade)}
+.warn{border:1px dashed #e5c2b7;background:#fdf4f0;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:.9rem;color:#6e4536}
+.warn b{color:var(--cinnabar)}
+.note{font-size:.86rem;color:var(--ink-2);margin:8px 2px}
+
+/* ---------- tables ---------- */
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:12px 0}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#f3ecda;font-weight:600;letter-spacing:.05em}
+td .en{font-family:var(--en-serif);color:var(--navy)}
+tr:nth-child(even) td{background:#fdfaf1}
+
+/* ---------- sample ---------- */
+details.sample{border:1px solid var(--line);border-radius:10px;margin-top:14px;background:#fff}
+details.sample summary{cursor:pointer;padding:10px 16px;font-weight:600;color:var(--navy);list-style:none;display:flex;align-items:center;gap:8px}
+details.sample summary::before{content:"▸";color:var(--gold)}
+details.sample[open] summary::before{content:"▾"}
+details.sample .sbody{padding:4px 18px 16px;font-family:var(--en-serif);font-size:.98rem;line-height:1.85;color:#2e3a48;white-space:pre-wrap}
+details.sample .sbody .cn{font-family:var(--sans);color:var(--ink-2);font-size:.85rem;display:block;margin-top:10px;border-top:1px dashed var(--line-2);padding-top:8px}
+
+/* ---------- toolbar ---------- */
+.tbar{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;flex-direction:column;gap:8px}
+.tbtn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-size:.83rem;cursor:pointer;box-shadow:0 4px 14px rgba(40,30,10,.14);color:var(--ink-2);font-family:inherit;display:flex;gap:6px;align-items:center}
+.tbtn:hover{color:var(--navy);border-color:var(--gold)}
+.tbtn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+#toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);background:var(--navy);color:#f2e9d5;padding:8px 20px;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99}
+#toast.show{opacity:.96}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);background:var(--card-2);padding:30px 20px 50px;color:var(--ink-2);font-size:.85rem}
+footer .fi{max-width:1180px;margin:0 auto}
+footer h4{font-family:var(--serif);color:var(--navy);margin:14px 0 6px;font-size:.98rem}
+footer ul{margin:4px 0;padding-left:18px}
+footer li{margin:2px 0}
+footer .src{font-size:.8rem;color:var(--ink-3)}
+footer .src a{color:var(--ink-3)}
+
+/* ---------- responsive ---------- */
+@media (max-width:940px){
+  .wrap{grid-template-columns:1fr;padding-top:18px}
+  aside{display:none}
+  .mnav{display:block;margin-bottom:20px}
+  .mnav summary{cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600;color:var(--navy)}
+  .mnav .nav{position:static;box-shadow:none;margin-top:8px}
+  .sec-sub{margin-left:0}
+  .hero-in{padding:36px 18px}
+}
+@media print{
+  .hero{background:#fff;color:#000}
+  .hero::after{display:none}
+  .hero .kicker,.hero .sub{color:#444}
+  .hero h1 em{color:#000}
+  .count{display:none}
+  .tbar,.mnav,aside,.copy{display:none!important}
+  body{background:#fff}
+  .wrap{display:block;padding:0}
+  .card,.nav{border-color:#999;box-shadow:none;break-inside:avoid}
+  .seal{box-shadow:none}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="kicker">Postgraduate Entrance Exam · English I · Writing</div>
+    <h1>考研英语一 · 作文模板手册 <em>2027</em></h1>
+    <div class="sub">大作文（图画 / 图表 / 图文结合 / 材料）+ 小作文（书信 / 通知 / 备忘录）｜每类题型均配 <b>基础版</b>（保分）与 <b>进阶版</b>（提分）两套模板，含背诵口诀、结构流程图、示例范文、话题语料库与 25 天冲刺计划。</div>
+    <div class="count">
+      <div class="cbox"><b id="cd-d">–</b><span>天</span></div>
+      <div class="cbox"><b id="cd-h">–</b><span>时</span></div>
+      <div class="cbox"><b id="cd-m">–</b><span>分</span></div>
+      <div class="cbox"><b id="cd-s">–</b><span>秒</span></div>
+      <div class="clabel">距 2026年12月26日（周六）14:00<br>考研英语初试</div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <nav class="nav" aria-label="目录">
+    <div class="nt">目 录</div>
+    <div class="grp">总 览</div>
+    <a href="#guide">使用指南</a>
+    <a href="#core">大作文总框架</a>
+    <div class="grp">大作文 · 题型模板</div>
+    <a href="#pic">图画作文</a>
+    <a href="#chart">图表作文</a>
+    <a href="#mix">图文结合</a>
+    <a href="#text">材料作文（备用）</a>
+    <div class="grp">小作文 · 题型模板</div>
+    <a href="#letter">万能书信</a>
+    <a href="#notice">通知告示</a>
+    <a href="#memo">备忘录（备用）</a>
+    <div class="grp">复 习 资 料</div>
+    <a href="#bank">语料库</a>
+    <a href="#plan">冲刺计划</a>
+    <a href="#refs">参考来源</a>
+  </nav>
+</aside>
+
+<main>
+
+<details class="mnav">
+  <summary>☰ 目录（点击展开）</summary>
+  <nav class="nav">
+    <a href="#guide">使用指南</a><a href="#core">大作文总框架</a>
+    <a href="#pic">图画作文</a><a href="#chart">图表作文</a>
+    <a href="#mix">图文结合</a><a href="#text">材料作文（备用）</a>
+    <a href="#letter">万能书信</a><a href="#notice">通知告示</a>
+    <a href="#memo">备忘录（备用）</a>
+    <a href="#bank">语料库</a><a href="#plan">冲刺计划</a><a href="#refs">参考来源</a>
+  </nav>
+</details>
+
+<!-- ============ 使用指南 ============ -->
+<section class="sec" id="guide">
+  <div class="sec-head"><div class="seal">壹</div><h2>使用指南</h2><div class="en">How to Use</div></div>
+  <p class="sec-sub">模板是<b>骨架</b>，不是成文——骨架可背诵，血肉自己长。</p>
+
+  <div class="card"><div class="card-head"><h3>三步用法</h3></div><div class="card-body">
+    <div class="flow"><span class="flabel">STEP</span><span class="step"><b>① 背框架</b>：每题型只记"几段·几句·每句干什么"</span><span class="arrow">→</span><span class="step"><b>② 背功能句</b>：基础版保底，进阶版提分</span><span class="arrow">→</span><span class="step"><b>③ 套真题</b>：限时成文，对照模板修订</span></div>
+    <div class="tip"><b>考场节奏：</b>小作文 15–18 分钟（约 100 词），大作文 30–35 分钟（160–200 词）。开写前先在草稿纸写下每段功能关键词，相当于给自己做一张"小抄提示卡"，可显著缓解紧张。</div>
+  </div></div>
+
+  <div class="card"><div class="card-head"><h3>三条铁律</h3></div><div class="card-body">
+    <table>
+      <tr><th style="width:130px">铁律</th><th>说明</th></tr>
+      <tr><td><b>① 槽位替换</b></td><td>模板中 <span class="slot" style="background:var(--slot-bg);border-bottom:2px dashed var(--slot-line);color:var(--slot-ink);padding:0 6px;border-radius:4px;font-weight:700">____</span> 是"主题词槽位"，必须按题目替换。阅卷第一刀就砍跑题：描述段点到题、论证段扣住题。</td></tr>
+      <tr><td><b>② 宁简勿错</b></td><td>基础版写满且零语法错误 ≈ 10–12 分（大作文），进阶版出现两处语法错误反而掉档。进阶句只背自己 100% 确定的，其余用基础句。</td></tr>
+      <tr><td><b>③ 防雷同</b></td><td>同一功能至少备 2 个句式，相邻段落不重复同一句式；全篇连用 First/Second 会判"结构单调"。</td></tr>
+    </table>
+    <div class="warn"><b>首段红线：</b>图画题不得出现 statistics / chart / data；图表题不得出现 picture / drawing——低级扣分点。</div>
+  </div></div>
+
+  <div class="card"><div class="card-head"><h3>评分标准速览（第五档 ≈ 17–20 分）</h3></div><div class="card-body">
+    <table>
+      <tr><th>维度</th><th>要求</th></tr>
+      <tr><td>内容</td><td>包含全部内容要点；描述段"硬要点"（画面要素/数据极值）一个不丢</td></tr>
+      <tr><td>结构</td><td>三段完整、逻辑连贯、衔接自然；缺尾段会被判"结构不完整"</td></tr>
+      <tr><td>语言</td><td>语法准确、词汇丰富、句式有变化；允许少量小错</td></tr>
+    </table>
+  </div></div>
+</section>
+
+<!-- ============ 大作文总框架 ============ -->
+<section class="sec" id="core">
+  <div class="sec-head"><div class="seal">贰</div><h2>大作文总框架</h2><div class="en">Master Frame</div></div>
+  <p class="sec-sub">10–12 句 / 160–200 词。四种题型共用同一副骨架，<b>只有首段"描述工具"不同</b>。</p>
+
+  <div class="card"><div class="card-head"><h3>三段式总图</h3><span class="badge b-star">必背</span></div><div class="card-body">
+    <div class="flow"><span class="flabel">首段</span><span class="step skey"><b>描述 3 句</b>｜总起描述 → 细节/数据 → 寓意点题</span><span class="arrow">→</span><span class="step skey"><b>中段 阐释 4–5 句</b>｜主题句 → 论证一 → 论证二 →（例证/对比）→ 小结</span><span class="arrow">→</span><span class="step skey"><b>尾段 评论 2–3 句</b>｜建议/呼吁 → 展望/升华</span></div>
+    <table>
+      <tr><th style="width:90px">段落</th><th style="width:110px">词数参考</th><th>核心任务</th><th style="width:200px">口诀</th></tr>
+      <tr><td>首段</td><td>50–60 词</td><td>客观描述（画面要素 / 数据极值），末尾一句点出主题；不要提前发表议论</td><td><b>描 → 点</b></td></tr>
+      <tr><td>中段</td><td>80–90 词</td><td>论证主题：论点—例证/解释 链条完整，避免"只罗列不论证"</td><td><b>证 ×2</b></td></tr>
+      <tr><td>尾段</td><td>40–50 词</td><td>回扣主题 + 具体建议 + 展望升华，保证结构完整</td><td><b>行 → 望</b></td></tr>
+    </table>
+  </div></div>
+
+  <div class="card"><div class="card-head"><h3>题型速查表 · 一张表背完全部</h3><span class="badge b-star">必背</span></div><div class="card-body">
+    <table>
+      <tr><th style="width:96px">题型</th><th>首段（描述）</th><th>中段（阐释）</th><th>尾段（评论）</th><th style="width:120px">口诀</th><th style="width:130px">优先级</th></tr>
+      <tr><td>图画作文</td><td>描图 1–2 句＋点题 1 句</td><td>论证①＋例证＋论证②</td><td>行动＋展望</td><td>描—点—证—行</td><td>★★★ 常规</td></tr>
+      <tr><td>图表作文</td><td>总体＋最高＋对比＋点题</td><td>原因①＋原因②</td><td>观点＋展望</td><td>数—题—因—评</td><td><b>★★★★ 2026 已考</b></td></tr>
+      <tr><td>图文结合</td><td>图 1 句＋表 1 句＋合 1 句</td><td>同图画作文</td><td>同图画作文</td><td>图—表—合</td><td>★★★ 常规</td></tr>
+      <tr><td>材料作文</td><td>转述＋提炼＋立场</td><td>理由①＋理由②</td><td>建议＋展望</td><td>述—立—证—行</td><td>★ 备用</td></tr>
+      <tr><td>书信</td><td>目的 1 句＋过渡 1 句</td><td>要点 2–3 句</td><td>期待＋结束</td><td>目—事—期</td><td>★★★★ 常考</td></tr>
+      <tr><td>通知</td><td>目的＋时间地点＋内容</td><td>报名＋注意</td><td>欢迎＋落款</td><td>事—时—地—联</td><td>★★★ 常考</td></tr>
+      <tr><td>备忘录</td><td>提醒事项 1 句</td><td>细节＋要求</td><td>联系句收尾</td><td>事—细—联</td><td>★ 备用</td></tr>
+    </table>
+    <div class="note">结构出处：本框架吸收潘赟"九宫格"（首段＝引题·描述·总结；中段＝意义引出·论证·总结；尾段＝评论·建议·憧憬）与石雷鹏"功能句"思想，重组为"每句一个功能"的 8 句式，便于逐句背诵。</div>
+  </div>
+
+  <div class="card"><div class="card-head"><h3>中段"万能角度"（想不出论点时的急救包）</h3><span class="badge b-opt">顾不得·平行展开法</span></div><div class="card-body">
+    <p class="note">中段卡壳时，从以下四个万能角度中<b>任选两个</b>，各写一句，把主题词填入 ____ 即可——这就是"平行展开法"：从不同角度去"夸"主题词。</p>
+    <table>
+      <tr><th style="width:120px">角度</th><th>英文模板句</th></tr>
+      <tr><td>个人成长</td><td class="en">____ helps individuals broaden their horizons and cultivate ____ 相关品质, which lays a solid foundation for personal growth.</td></tr>
+      <tr><td>社会发展</td><td class="en">____ contributes to social harmony and progress, enabling the whole society to move forward in a more healthy direction.</td></tr>
+      <tr><td>效率</td><td class="en">____ greatly improves efficiency, allowing people to accomplish more with less time and energy.</td></tr>
+      <tr><td>身心健康</td><td class="en">____ is conducive to people's physical and mental well-being, relieving them of the heavy pressure of modern life.</td></tr>
+    </table>
+    <div class="mnem">口诀：<span class="say">"个人—社会—效率—健康"，四角度任选二，主题词一换，中间段立成。</span></div>
+  </div></div>
+</section>
+
+<!-- ============ 图画作文 ============ -->
+<section class="sec" id="pic">
+  <div class="sec-head"><div class="seal">叁</div><h2>图画作文</h2><div class="en">Picture Writing</div></div>
+  <p class="sec-sub">英语一传统主打题型。2025 真题＝两幅对比漫画（身教胜于言传）。<b>对比图必用对比句</b>（见基础版 S1 提示）。</p>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="flow"><span class="flabel">结构</span><span class="step skey"><b>首段 3 句</b></span><span class="step">描图</span><span class="arrow">→</span><span class="step">细节/配文</span><span class="arrow">→</span><span class="step">点题</span><span class="arrow" style="opacity:.4">…</span><span class="step skey"><b>中段 4 句</b></span><span class="step">论证①</span><span class="step">例证</span><span class="step">论证②</span><span class="arrow" style="opacity:.4">…</span><span class="step skey"><b>尾段 2 句</b></span><span class="step">行动</span><span class="step">展望</span></div>
+
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">As is vividly depicted in the picture, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">正如图画生动描绘的那样，<span class="hint">［谁＋在做什么＋场景］</span>。· 对比图写法：The two pictures form a sharp contrast: <span class="slot">____</span>.（两幅图画形成鲜明对比）</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">What strikes me most is <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">最令我印象深刻的是<span class="hint">［画面最突出的细节：表情／文字／反差］</span>。· 若有配文必用：Below the picture lies a caption which reads: "<span class="slot">____</span>".（图画下方配有文字……）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">Simple as the picture is, the meaning behind it is profound: the importance of <span class="slot">____</span> can never be overstated.</span><button class="copy">复制</button><span class="sen-cn">图画虽简单，寓意却深刻：<span class="hint">［主题词］</span>的重要性怎么强调都不为过。<b>（点题句，必写）</b></span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">To begin with, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">首先，<span class="hint">［论证一·个人层面：该主题对个人有何意义］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">A case in point is that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">一个典型的例子是<span class="hint">［名人／身边现象］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">Moreover, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，<span class="hint">［论证二·社会层面：对集体／社会的影响］</span>。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Therefore, it is advisable for us to <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">因此，我们应当<span class="hint">［动词原形短语：具体做法］</span>。</span></div>
+        <div class="sen"><span class="sen-no">8</span><span class="sen-en">Only in this way can we <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">只有这样，我们才能<span class="hint">［美好结果］</span>。（倒装句，全题型通用收尾）</span></div>
+        <div class="mnem">口诀：<span class="say">"描图—点题—论证×2—行动—展望"</span>　8 句成文，主题词只换 3 个槽位。</div>
+      </div>
+
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">The cartoon above vividly mirrors a common phenomenon in our daily life: <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">上幅漫画生动映照了我们生活中的一个普遍现象：<span class="hint">［画面概括，用现在分词或定语从句收束细节］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">Below the drawing is a caption which reads, "<span class="slot">____</span>".</span><button class="copy">复制</button><span class="sen-cn">图画下方配文写道：<span class="hint">［图中文字，无配文则省略本句］</span>。（倒装句亮点）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">Apparently, what the artist intends to convey is that <span class="slot">____</span>, a message that can never be overemphasized.</span><button class="copy">复制</button><span class="sen-cn">显然，作者意在传达：<span class="hint">［主题句］</span>——这一信息怎么强调都不为过。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">The significance of <span class="slot">____</span> lies in two aspects. For one thing, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn"><span class="hint">［主题词］</span>的意义在于两个方面。一方面，<span class="hint">［个人层面，用 because／定语从句展开］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">For another, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">另一方面，<span class="hint">［社会层面，用 While…／让步状语从句对比］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">History abounds with cases where <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">历史上有不胜枚举的例子：<span class="hint">［如 Edison, who failed thousands of times before inventing the light bulb］</span>。（例证与论点用 who 从句勾连）</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Accordingly, it is high time that we <span class="slot">____</span> rather than <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">因此，我们是时候<span class="hint">［做法·过去式动词］</span>，而不是<span class="hint">［反面做法］</span>。（虚拟语气亮点）</span></div>
+        <div class="sen"><span class="sen-no">8</span><span class="sen-en">Only when <span class="slot">____</span> can we truly <span class="slot">____</span>, for <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">只有<span class="hint">［条件从句］</span>，我们才能真正<span class="hint">［结果］</span>，因为<span class="hint">［谚语收尾：如 Actions speak louder than words.（行胜于言）］</span>。</span></div>
+        <div class="mnem">口诀：<span class="say">"镜—题—两面—例—行—望"</span>　升级点＝倒装 + 虚拟 + 非谓语 + 定语从句各用一次，长短句交错。</div>
+      </div>
+
+      <details class="sample"><summary>示例范文 · 2025 真题（身教胜于言传）· 基础版套写 ｜ 约 165 词</summary><div class="sbody">As is vividly depicted in the picture, the two pictures form a sharp contrast: in the first, a father watches TV while ordering his son to study hard; in the second, the father reads together with his son at the desk. Simple as the picture is, the meaning behind it is profound: the importance of setting a good example can never be overstated.
+
+To begin with, parents are the first teachers of their children, and children tend to imitate what parents do rather than what they say. A case in point is that a child raised in a book-loving family usually develops a reading habit naturally. Moreover, leading by example helps build a warm family atmosphere, which is essential for a child's healthy growth.
+
+Therefore, it is advisable for parents to improve themselves before expecting their children to do so. Only in this way can children develop good habits and grow up healthily.<span class="cn">【译文】正如图画生动描绘的那样：第一幅图中父亲一边看电视一边命令儿子学习；第二幅图中父亲与儿子一同伏案读书。图画虽简单，寓意却深刻——以身作则的重要性怎么强调都不为过。首先，父母是孩子的第一任老师，孩子模仿的是父母的行动而非言语。例如，在书香家庭中长大的孩子往往自然养成阅读习惯。此外，以身作则能营造温暖的家庭氛围，这对孩子健康成长至关重要。因此，父母在要求孩子之前应先提升自己。只有这样，孩子才能养成良好习惯、健康成长。</span></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 图表作文 ============ -->
+<section class="sec" id="chart">
+  <div class="sec-head"><div class="seal">肆</div><h2>图表作文</h2><div class="en">Chart Writing</div></div>
+  <p class="sec-sub"><b>2026 真题英语一大作文首次直接考图表</b>（养老机器人接受度调查）——本模板为 2027 备考重点，优先级高于图画作文。</p>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="flow"><span class="flabel">结构</span><span class="step skey"><b>首段 4 句</b></span><span class="step">总体</span><span class="step">最高值</span><span class="step">对比值</span><span class="step">点题</span><span class="arrow" style="opacity:.4">…</span><span class="step skey"><b>中段 3 句</b></span><span class="step">原因①</span><span class="step">原因②</span><span class="arrow" style="opacity:.4">…</span><span class="step skey"><b>尾段 2 句</b></span><span class="step">观点</span><span class="step">展望</span></div>
+
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">As is clearly illustrated in the chart, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">如图表清晰所示，<span class="hint">［图表主题＋总体概况：一项关于……的调查显示……］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">To be specific, <span class="slot">____</span> ranks first, accounting for <span class="slot">____</span>%.</span><button class="copy">复制</button><span class="sen-cn">具体而言，<span class="hint">［最高项］</span>位居第一，占比<span class="hint">［数据］</span>%。（最高值句＝硬要点）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">By contrast, <span class="slot">____</span> takes up the smallest share, at merely <span class="slot">____</span>%.</span><button class="copy">复制</button><span class="sen-cn">相比之下，<span class="hint">［最低项］</span>占比最低，仅为<span class="hint">［数据］</span>%。（对比句＝硬要点）</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">The statistics, to a large extent, reveal that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">这些数据在很大程度上揭示：<span class="hint">［现象／趋势］</span>。<b>（点题句，必写）</b></span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">Several factors can account for this phenomenon. First and foremost, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">若干因素可以解释这一现象。首先，<span class="hint">［原因一：需求／观念］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">In addition, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，<span class="hint">［原因二：技术／政策／社会］</span>。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">From my perspective, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">在我看来，<span class="hint">［观点：利／弊／应如何做］</span>。</span></div>
+        <div class="sen"><span class="sen-no">8</span><span class="sen-en">I am convinced that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">我坚信，<span class="hint">［未来趋势／展望］</span>。</span></div>
+        <div class="mnem">口诀：<span class="say">"总体—极值—对比—点题—原因×2—评—望"</span>　数据描述就背三个动作：排名、占比、对比。</div>
+      </div>
+
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">The bar chart presents the results of a survey concerning <span class="slot">____</span>, a trend that has aroused wide public attention.</span><button class="copy">复制</button><span class="sen-cn">该柱状图呈现了一项关于<span class="hint">［主题］</span>的调查结果——这一趋势已引起广泛关注。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">As is shown, <span class="slot">____</span> ranks first with <span class="slot">____</span>, followed by <span class="slot">____</span> at <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">如图所示，<span class="hint">［最高项］</span>以<span class="hint">［数据］</span>居首，紧随其后的是<span class="hint">［次高项］</span>（<span class="hint">［数据］</span>）。</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">Meanwhile, <span class="slot">____</span> accounts for merely <span class="slot">____</span>, a striking contrast that deserves our attention.</span><button class="copy">复制</button><span class="sen-cn">与此同时，<span class="hint">［最低项］</span>仅占<span class="hint">［数据］</span>，这一鲜明反差值得我们注意。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">What lies behind these figures is the fact that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">数据背后的事实是：<span class="hint">［现象的名词化总结］</span>。（主语从句亮点）</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">To begin with, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">首先，<span class="hint">［原因一，可用 with 结构：With the rapid development of …, …］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">Moreover, it is <span class="slot">____</span> that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，正是<span class="hint">［因素］</span>使得<span class="hint">［结果］</span>。（强调句亮点）</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Every coin has two sides: while <span class="slot">____</span>, <span class="slot">____</span> cannot be overlooked.</span><button class="copy">复制</button><span class="sen-cn">凡事皆有两面：虽然<span class="hint">［好处］</span>，<span class="hint">［潜在问题］</span>也不容忽视。（科技/社会类话题用；纯正面话题改用：It is advisable that <span class="slot">____</span>.）</span></div>
+        <div class="sen"><span class="sen-no">8</span><span class="sen-en">Only through joint efforts of <span class="slot">____</span> can we <span class="slot">____</span>, and such a trend is bound to exert a far-reaching influence on our society.</span><button class="copy">复制</button><span class="sen-cn">唯有<span class="hint">［主体］</span>共同努力，我们才能<span class="hint">［结果］</span>，而这一趋势必将对社会产生深远影响。</span></div>
+        <div class="mnem">口诀：<span class="say">"极值两句连，主语从句点，强调句归因，硬币两面收"</span></div>
+      </div>
+
+      <div class="tip"><b>数据句型补充库（趋势图/折线图备用）：</b>The number of ____ has witnessed a noticeable rise from ____ to ____. ／ The number of ____ has been on a noticeable rise, growing from 406 to 607.（完成进行时＋非谓语，动态图升级款）／ There is a gradual decline in the percentage of ____. ／ The figure of ____ remains relatively stable during this period. ／ The proportion of ____ peaked at ____% in ____. ／ The past decade has witnessed a sharp rise in ____.（拟人）／ Compared with ____, ____ is nearly twice as large.</div>
+
+      <details class="sample"><summary>示例范文 · 2026 真题（养老机器人）· 基础版套写 ｜ 约 160 词（数据为示意）</summary><div class="sbody">As is clearly illustrated in the chart, a survey on consumers' acceptance of elderly-care robots shows that most respondents are open to the technology while some still have concerns. To be specific, the willingness to accept such robots ranks first, accounting for about 60%. By contrast, safety concerns take up the smallest share, at merely 15%. The statistics, to a large extent, reveal that technology is playing an increasingly important role in elderly care.
+
+Several factors can account for this phenomenon. First and foremost, China is facing an aging society, so the demand for elderly care keeps rising. In addition, the rapid development of artificial intelligence has made service robots smarter and more affordable. From my perspective, we should welcome this trend while taking its potential risks seriously. I am convinced that with proper regulation, technology will bring more warmth than worries to the elderly.<span class="cn">【译文】如图表清晰所示，一项关于养老机器人消费者接受度的调查显示，多数受访者持开放态度，但部分人仍有顾虑。具体而言，"愿意接受"占比最高，约 60%；而"安全隐患顾虑"占比最低，仅 15%。这些数据在很大程度上揭示：科技正在养老领域扮演日益重要的角色。若干因素可以解释这一现象：首先，中国正面临老龄化社会，养老需求持续上升；此外，人工智能的快速发展让服务机器人更智能、更平价。在我看来，我们应欢迎这一趋势，同时严肃对待潜在风险。我坚信，在合理监管之下，科技给老年人带来的温暖将多于忧虑。</span></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 图文结合 ============ -->
+<section class="sec" id="mix">
+  <div class="sec-head"><div class="seal">伍</div><h2>图文结合</h2><div class="en">Picture + Chart</div></div>
+  <p class="sec-sub">2024 真题首次出现（公园健身图 + 城市公园数量柱状图）。<b>描述段图画、图表各写 1–2 句，缺一即丢分</b>；中尾段与图画作文共用。</p>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="flow"><span class="flabel">首段关键</span><span class="step skey"><b>图 1 句</b> + <b>表 1 句</b> + <b>合 1 句</b></span><span class="arrow" style="opacity:.4">…</span><span class="step">中段／尾段＝图画作文模板</span></div>
+
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">As is shown in the picture, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">如图所示，<span class="hint">［图画描述：人物＋动作＋场景］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">The bar chart beside it indicates that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">旁边的柱状图显示，<span class="hint">［关键数据：从 … 增至 …／占比］</span>。（只写最关键 1–2 个数据）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">The combination of the two reveals a notable fact: <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">图与表共同揭示了一个显著事实：<span class="hint">［两者共同指向的主题］</span>。<b>（点题句，必写）</b></span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">To begin with, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">首先，<span class="hint">［论证一］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">A case in point is that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">一个典型的例子是<span class="hint">［例证］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">Moreover, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，<span class="hint">［论证二］</span>。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Therefore, it is advisable for us to <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">因此，我们应当<span class="hint">［做法］</span>。</span></div>
+        <div class="sen"><span class="sen-no">8</span><span class="sen-en">Only in this way can we <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">只有这样，我们才能<span class="hint">［展望］</span>。</span></div>
+        <div class="mnem">口诀：<span class="say">"图一句—表一句—合一点题"，之后全程走图画作文路线。</span></div>
+      </div>
+
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">The picture and the chart jointly tell a story of <span class="slot">____</span>: in the drawing, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">图画与图表共同讲述着一个关于<span class="hint">［主题］</span>的故事：图中，<span class="hint">［画面概括］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">As the statistics indicate, the figure has witnessed a noticeable rise from <span class="slot">____</span> to <span class="slot">____</span>, echoing the scene depicted in the picture.</span><button class="copy">复制</button><span class="sen-cn">数据显示，该数字从<span class="hint">［数据］</span>显著上升至<span class="hint">［数据］</span>，与图中场景相互呼应。（echoing 呼应＝图文勾连的高分动作）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">Apparently, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">显然，<span class="hint">［两者共同揭示的深层含义／原因］</span>。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">The significance of <span class="slot">____</span> lies in two aspects. For one thing, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn"><span class="hint">［主题词］</span>的意义在于两方面。一方面，<span class="hint">［论证一］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">For another, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">另一方面，<span class="hint">［论证二，可用 While… 对比］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">History abounds with cases where <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">历史上不乏这样的例子：<span class="hint">［例证］</span>。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Accordingly, it is high time that we <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">因此，我们是时候<span class="hint">［行动·过去式动词］</span>。</span></div>
+        <div class="sen"><span class="sen-no">8</span><span class="sen-en">Only when <span class="slot">____</span> can we truly <span class="slot">____</span>, for <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">只有<span class="hint">［条件］</span>，我们才能真正<span class="hint">［结果］</span>，因为<span class="hint">［升华］</span>。</span></div>
+        <div class="mnem">口诀：<span class="say">"图—表—合—证—行—望"，进阶版靠 echoing 一词打通图文。</span></div>
+      </div>
+
+      <div class="tip"><b>首段细节升级句式（复合图专讲）：</b>主句＋非谓语：SVO, doing / to do sth.；独立主格：A＋谓语＋其他, with B＋doing/done。例：two kids are running around the fitness areas, with another boy saying "…"。图表句直接复用图表作文的"数据句型补充库"。</div>
+
+      <details class="sample"><summary>示例范文 · 2024 真题（公园健身）· 基础版套写 ｜ 约 150 词</summary><div class="sbody">As is shown in the picture, two citizens are jogging in a public fitness area, and a young man remarks that the new park near his home is delightful. The bar chart beside it indicates that the number of parks in a city has risen from 406 in 2020 to 607 in 2022. The combination of the two reveals a notable fact: with better public facilities, more people are embracing a healthy lifestyle.
+
+To begin with, the government has invested heavily in public fitness facilities, making exercise convenient for everyone. A case in point is that more jogging tracks and fitness corners have been built in residential areas. Moreover, a growing number of people are attaching greater importance to physical and mental health.
+
+Therefore, it is advisable for us to make full use of these facilities and develop regular exercise habits. Only in this way can we enjoy a healthier and happier life.<span class="cn">【译文】如图所示，两位市民正在公共健身区慢跑，一位年轻人感叹家附近的新公园十分惬意。旁边的柱状图显示，某城市公园数量从 2020 年的 406 座增至 2022 年的 607 座。两者共同揭示一个显著事实：随着公共设施完善，越来越多的人正在拥抱健康生活方式。首先，政府大力投入公共健身设施，让人人锻炼都方便；例如居民区新建了更多步道和健身角。此外，越来越多的人更加重视身心健康。因此，我们应充分利用这些设施、养成规律锻炼的习惯。只有这样，我们才能享受更健康、更快乐的生活。</span></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 材料作文 ============ -->
+<section class="sec" id="text">
+  <div class="sec-head"><div class="seal">陆</div><h2>材料作文</h2><div class="en">Material Writing · 备用</div></div>
+  <p class="sec-sub">大纲备用题型，<b>历史上从未考过</b>。掌握本页 7 句即可，不必投入过多时间。</p>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span><span class="badge b-opt">低频备用</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">As is stated in the passage, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">正如材料所述，<span class="hint">［用自己的话转述核心内容，勿照抄原文］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">The message it conveys is that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">材料传达的观点是：<span class="hint">［提炼观点］</span>。</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">From my point of view, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">在我看来，<span class="hint">［立场：I am in favor of this view.／The view holds water.］</span>。<b>（立场句，必写）</b></span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">To begin with, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">首先，<span class="hint">［理由一］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">Moreover, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，<span class="hint">［理由二，可让步：Admittedly, …, yet …］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">Therefore, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">因此，<span class="hint">［结论／建议］</span>。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Only in this way can we <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">只有这样，我们才能<span class="hint">［展望］</span>。</span></div>
+        <div class="mnem">口诀：<span class="say">"转述—提炼—立场—论证×2—建议"</span>　立场必须明确，摇摆不定＝跑题。</div>
+      </div>
+
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">As an old saying goes, "<span class="slot">____</span>", and the passage above further explains that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">古语有云："<span class="hint">［材料引语／谚语］</span>"，材料进一步阐释：<span class="hint">［转述］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">Undeniably, the argument carries a grain of truth, for <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">不可否认，该观点有一定道理，因为<span class="hint">［其合理之处］</span>。</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">Nevertheless, <span class="slot">____</span>, which is the very message the author intends to convey.</span><button class="copy">复制</button><span class="sen-cn">然而，<span class="hint">［更深层／更全面的看法］</span>——这正是作者想要传达的核心。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">For one thing, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">一方面，<span class="hint">［论证一］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">For another, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">另一方面，<span class="hint">［论证二］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">It is advisable that we <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">我们理应<span class="hint">［建议·动词原形］</span>。（虚拟语气亮点）</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Only by <span class="slot">____</span> can <span class="slot">____</span>, for <span class="slot">____</span> serves as the very cornerstone of <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">唯有<span class="hint">［动名词做法］</span>，<span class="hint">［主体］</span>才能<span class="hint">［结果］</span>，因为<span class="hint">［主题词］</span>正是<span class="hint">［宏大目标］</span>的基石。（cornerstone 升华收尾）</span></div>
+      </div>
+      <div class="tip"><b>大纲样题与材料阅读技巧：</b>样题指令为 "Read the following excerpt from an article… explain whether or to what extent you agree with the author（160–200 词）"——立场明确是硬要求。读材料时先找转折词（however / yet / nevertheless），转折前后常是两种对立观点；材料句间无转折时，读懂一句即可归纳。引题备用句：The topic of ____ has caused / triggered / sparked more and more attention and discussions.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 小作文总框架 ============ -->
+<section class="sec" id="letter">
+  <div class="sec-head"><div class="seal">柒</div><h2>小作文 · 万能书信</h2><div class="en">Practical Writing · Letter</div></div>
+  <p class="sec-sub">约 100 词 / 10 分。近三年真题全是"回复朋友 Paul 的邮件"。<b>一封万能信 = 万能开头 + 万能过渡 + 要点×2~3 + 万能结尾</b>，中间段按信种换"素材句"。</p>
+
+  <div class="card">
+    <div class="card-head"><h3>格式（顶格书写，段间空行，落款右对齐）</h3></div><div class="card-body">
+      <div class="flow"><span class="step"><b>Dear Paul,</b></span><span class="arrow">→</span><span class="step"><b>正文 3 段</b></span><span class="arrow">→</span><span class="step"><b>Yours sincerely,</b></span><span class="arrow">→</span><span class="step"><b>Li Ming</b></span></div>
+      <div class="warn"><b>格式自查：</b>称呼顶格＋逗号（Dear Paul,）；题干人名（Paul/Jack/John）必须照抄，写错＝扣分；署名必须用 Li Ming，切勿写真名；Yours sincerely（或 Sincerely yours，两种均可）与 Li Ming 右下角右对齐。急救口诀："信函有称呼，落款李明签；通知大标题，单位右下边。"</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>万能书信模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="flow"><span class="flabel">结构</span><span class="step skey"><b>目的 1 句</b></span><span class="step">过渡 1 句</span><span class="step skey"><b>要点 2–3 句</b></span><span class="step">期待 1 句</span><span class="step">结束 1 句</span></div>
+
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">I am writing to <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">我写信是为了<span class="hint">［目的·动词短语，见下方"8 类信种"表］</span>。（万能目的句）</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">The following are some <span class="slot">____</span> for your reference.</span><button class="copy">复制</button><span class="sen-cn">以下是一些<span class="hint">［suggestions／details／arrangements］</span>，供你参考。</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">First of all, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">首先，<span class="hint">［要点一：时间/地点/内容/建议一］</span>。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">Besides, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，<span class="hint">［要点二］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">Last but not least, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">最后但同样重要的是，<span class="hint">［要点三，可省略］</span>。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">I sincerely hope that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">我真诚希望<span class="hint">［期待内容］</span>。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">I am looking forward to your early reply.</span><button class="copy">复制</button><span class="sen-cn">期待你的早日回复。（全信种通用收尾）</span></div>
+        <div class="mnem">口诀：<span class="say">"目—事—期"</span>：目的句开头、把事情讲清楚、期待句收尾，中间 First/Besides/Last 三连。</div>
+      </div>
+
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">I am writing with the purpose of <span class="slot">____</span>, and I would be more than delighted if <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">我写信旨在<span class="hint">［动名词目的］</span>；如果<span class="hint">［条件］</span>，我将不胜欣喜。（more than 强调亮点）</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">Considering <span class="slot">____</span>, I would like to <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">考虑到<span class="hint">［背景］</span>，我想<span class="hint">［提出要点］</span>。（非谓语开头亮点）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">To begin with, <span class="slot">____</span> is scheduled to be held on <span class="slot">____</span> in <span class="slot">____</span>, which will last for about <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">首先，<span class="hint">［活动］</span>定于<span class="hint">［日期］</span>在<span class="hint">［地点］</span>举行，持续约<span class="hint">［时长］</span>。（邀请/告知类时间地点万能句）</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">Besides, <span class="slot">____</span>, since <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">此外，<span class="hint">［要点二］</span>，因为<span class="hint">［理由］</span>。（原因状语亮点）</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">Your <span class="slot">____</span> would add greatly to <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">你的<span class="hint">［presence／participation／help］</span>将为<span class="hint">［活动/事］</span>大大增色。</span></div>
+        <div class="sen"><span class="sen-no">6</span><span class="sen-en">I would appreciate it if you could <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">如果你能<span class="hint">［行动］</span>，我将不胜感激。</span></div>
+        <div class="sen"><span class="sen-no">7</span><span class="sen-en">Should you have any questions, please do not hesitate to contact me.</span><button class="copy">复制</button><span class="sen-cn">如有任何问题，请随时联系我。（虚拟倒装收尾亮点）</span></div>
+        <div class="mnem">口诀：<span class="say">"非谓开头，more than 表意，should 倒装收"</span>　三处亮点即可，小作文 100 词不必句句升级。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Monkey「三分归元」· 审题五问与尾段二选一</h3><span class="badge b-opt">回复询问信专用</span></div><div class="card-body">
+      <div class="tip"><b>审题五问：</b>① 对方是谁？→ 定称呼；② 是不是 notice（题干有无 notice 一词）→ 定首句；③ 主要目的是什么？→ 定首段写法；④ 内容属"是什么（时间地点）／为什么（理由利弊）／怎么办（建议做法）"哪一元？→ 定中间段论点；⑤ 是否需要回信？→ 定尾段。</div>
+      <table>
+        <tr><th style="width:150px">尾段二选一</th><th>句型</th></tr>
+        <tr><td><b>不需要回信</b><br>（公告／招募／回复询问）</td><td class="en">I would be glad if you found the information mentioned above helpful. Should you have any further questions, please feel free to contact me.</td></tr>
+        <tr><td><b>需要回信</b><br>（建议／邀请／推荐／投诉／申请等）</td><td class="en">I would appreciate it if you could take my invitation into consideration. I am looking forward to your favorable reply.</td></tr>
+      </table>
+      <div class="note">近三年真题（回复 Paul 的邮件）按"回复询问 → 不需要回信"处理，直接套用第一句，比泛泛的 looking forward to your early reply 更贴题。</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>8 类信种 · 目的句 + 中间段素材（按信种替换 S1 与要点句）</h3></div><div class="card-body">
+      <table>
+        <tr><th style="width:110px">信种</th><th style="width:46%">目的句（填入 S1）</th><th>中间段素材句（2–3 选 2）</th></tr>
+        <tr><td><b>建议信</b></td><td class="en">I am writing to offer some suggestions on ____.</td><td class="en">I suggest that you ____. ／ It would be better for you to ____. ／ You may as well ____, which will help you ____.</td></tr>
+        <tr><td><b>邀请信</b></td><td class="en">I am writing to extend my invitation to you for ____.</td><td class="en">The activity is scheduled to be held in ____ at ____ on ____. ／ It will feature ____. ／ Your presence will definitely add to the fun.</td></tr>
+        <tr><td><b>回复询问信</b></td><td class="en">I am writing to reply to your letter about ____.</td><td class="en">As for the ____ you mentioned, ____. ／ To be specific, ____. ／ In terms of ____, ____.</td></tr>
+        <tr><td><b>感谢信</b></td><td class="en">I am writing to express my heartfelt gratitude for your ____.</td><td class="en">But for your ____, I would not have ____.（虚拟）／ Your kindness will be remembered forever. ／ Please accept my thanks again.</td></tr>
+        <tr><td><b>祝贺信</b></td><td class="en">I am writing to convey my warmest congratulations on your ____.</td><td class="en">I am delighted to learn that you ____. ／ Your success is the natural result of your ____. ／ Congratulations again and best wishes!</td></tr>
+        <tr><td><b>道歉信</b></td><td class="en">I am writing to make an apology for ____.</td><td class="en">I am terribly sorry that ____. ／ I would appreciate it if you could ____. ／ I promise that such a thing will never happen again.</td></tr>
+        <tr><td><b>投诉信</b></td><td class="en">I am writing to complain about ____.</td><td class="en">To be specific, ____.（陈述问题）／ I would appreciate it if you could ____ (give me a refund / replace it) as soon as possible.</td></tr>
+        <tr><td><b>推荐信</b></td><td class="en">I am writing to recommend ____ to you.</td><td class="en">____ (he/she/it) stands out for ____. ／ Besides, ____. ／ I am convinced that ____.</td></tr>
+      </table>
+      <div class="note">近三年真题信种：2024 建议、2025 询问+协助、2026 询问+文化介绍——<b>建议信与回复询问信优先背熟</b>。</div>
+    </div>
+  </div>
+
+  <details class="sample"><summary>示例范文 · 2024 真题（给 Paul 建议信）· 基础版套写 ｜ 约 100 词</summary><div class="sbody">Dear Paul,
+
+I am writing to offer some suggestions on your oral presentation about an ancient scientist. The following are some suggestions for your reference.
+
+First of all, I suggest that you choose a scientist you are truly interested in, such as Zhang Heng. Besides, it would be better for you to organize your report into three parts: his life story, his major achievements and his influence. Last but not least, practice speaking aloud several times, which will help you deliver the report with confidence.
+
+I sincerely hope that my suggestions will be helpful. I am looking forward to your success.
+
+Yours sincerely,
+Li Ming<span class="cn">【译文】亲爱的保罗：我写信就你关于一位古代科学家的口头报告提些建议，以下建议供你参考。首先，我建议你选择一位真正感兴趣的科学家，比如张衡。此外，你最好把报告分成三部分：生平、主要成就与影响。最后，多次大声练习，这能帮你自信地完成报告。我真诚希望这些建议对你有帮助，期待你成功。你的真诚的，李明。</span></div></details>
+</section>
+
+<!-- ============ 通知告示 ============ -->
+<section class="sec" id="notice">
+  <div class="sec-head"><div class="seal">捌</div><h2>小作文 · 通知告示</h2><div class="en">Notice</div></div>
+  <p class="sec-sub">大纲常考题型。<b>时间、地点、活动内容三项缺一不可</b>——格式规范优先于语言文采。</p>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>通知模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="flow"><span class="flabel">格式</span><span class="step"><b>NOTICE 居中大写</b>＋日期写标题右下方</span><span class="arrow">→</span><span class="step skey"><b>正文</b>：目的→时间地点→内容→报名→欢迎</span><span class="arrow">→</span><span class="step"><b>落款右下</b>：发布单位（如 The Student Union）</span></div>
+      <div class="warn"><b>格式要点：</b>标题与落款缺一直接扣分（格式＋信息完整约占 30% 权重）；通知落款写单位、不签个人名；时态——未发生活动用 will be held，固定要求用 are required。</div>
+
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">In order to <span class="slot">____</span>, <span class="slot">____</span> is going to hold <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">为了<span class="hint">［目的：enrich our campus life／celebrate …］</span>，<span class="hint">［主办方］</span>将举办<span class="hint">［活动］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">The activity is scheduled to be held on <span class="slot">____</span> at <span class="slot">____</span> in <span class="slot">____</span>, and it will last for about <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">活动定于<span class="hint">［日期］</span><span class="hint">［时间］</span>在<span class="hint">［地点］</span>举行，持续约<span class="hint">［时长］</span>。<b>（时间地点句，必写）</b></span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">During the activity, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">活动期间，<span class="hint">［内容：there will be …／participants will …］</span>。<b>（内容句，必写）</b></span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">Those who are interested are expected to <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">有意参加者请<span class="hint">［报名方式：sign up before …／contact … at …］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">All students are warmly welcome to take part in it.</span><button class="copy">复制</button><span class="sen-cn">欢迎全体同学踊跃参加。</span></div>
+        <div class="mnem">口诀：<span class="say">"事—时—地—联"</span>：什么事、何时何地、怎么联系报名。</div>
+      </div>
+
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">It is hereby announced that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">兹通知：<span class="hint">［事项］</span>。（正式被动开头亮点）</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">The event, to be held in <span class="slot">____</span>, will kick off on <span class="slot">____</span> at <span class="slot">____</span> and come to an end at <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">本次活动将在<span class="hint">［地点］</span>举行，于<span class="hint">［日期］</span><span class="hint">［开始时间］</span>开始，<span class="hint">［结束时间］</span>结束。（不定式后置定语＋短语动词亮点）</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">The highlights include <span class="slot">____</span>, not to mention <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">活动亮点包括<span class="hint">［内容一］</span>，更不用说<span class="hint">［内容二］</span>。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">Please note that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">请注意，<span class="hint">［注意事项：如 Seats are limited, so early registration is encouraged.］</span>。</span></div>
+        <div class="sen"><span class="sen-no">5</span><span class="sen-en">We are looking forward to your active participation.</span><button class="copy">复制</button><span class="sen-cn">期待大家的积极参与。</span></div>
+      </div>
+
+      <details class="sample"><summary>示例范文 · 招募志愿者通知 · 基础版套写 ｜ 约 95 词</summary><div class="sbody">NOTICE
+
+In order to promote traditional Chinese culture, the Student Union is going to hold a Traditional Culture Festival. The activity is scheduled to be held in the school auditorium at 7:00 p.m. on December 20, and it will last for about two hours. During the activity, there will be Peking Opera performances, paper-cutting shows and a quiz about traditional festivals. Those who are interested are expected to sign up at the Student Union office before December 15. All students are warmly welcome to take part in it.
+
+The Student Union
+December 10, 2026<span class="cn">【译文】通知：为弘扬中华优秀传统文化，学生会将举办传统文化节。活动定于 12 月 20 日晚 7 点在学校礼堂举行，持续约两小时。活动期间将有京剧表演、剪纸展示和传统节日知识问答。有意参加者请于 12 月 15 日前到学生会办公室报名。欢迎全体同学踊跃参加。学生会，2026 年 12 月 10 日。</span></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 备忘录 ============ -->
+<section class="sec" id="memo">
+  <div class="sec-head"><div class="seal">玖</div><h2>小作文 · 备忘录</h2><div class="en">Memo · 备用</div></div>
+  <p class="sec-sub">低频备用题型。格式要素齐全即可拿分，不必追求文采。</p>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>备忘录模板</h3>
+      <span class="badge b-basic">基础版 · 保分</span><span class="badge b-adv">进阶版 · 提分</span><span class="badge b-opt">低频备用</span>
+      <div class="tabs"><button class="tab on-basic on" data-v="basic">基础版</button><button class="tab on-adv" data-v="adv">进阶版</button></div>
+    </div>
+    <div class="card-body">
+      <div class="flow"><span class="flabel">格式</span><span class="step"><b>MEMORANDUM（居中）</b></span><span class="arrow">→</span><span class="step"><b>To:</b>　<b>From:</b>　<b>Date:</b>　<b>Subject:</b></span><span class="arrow">→</span><span class="step"><b>正文 3–4 句</b></span></div>
+      <div class="panel" data-v="basic">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">I am writing to remind you that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">特此提醒：<span class="hint">［事项］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">To be specific, <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">具体而言，<span class="hint">［细节：时间/地点/要求］</span>。</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">Please <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">请<span class="hint">［行动：attend the meeting on time／confirm before …］</span>。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">If you have any questions, please contact me.</span><button class="copy">复制</button><span class="sen-cn">如有疑问，请联系我。</span></div>
+      </div>
+      <div class="panel is-hidden" data-v="adv">
+        <div class="sen"><span class="sen-no">1</span><span class="sen-en">This memo is to inform you of <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">本备忘录旨在告知<span class="hint">［事项］</span>。</span></div>
+        <div class="sen"><span class="sen-no">2</span><span class="sen-en">Details are as follows: <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">详情如下：<span class="hint">［要点，用分号列举］</span>。</span></div>
+        <div class="sen"><span class="sen-no">3</span><span class="sen-en">It is expected that <span class="slot">____</span>.</span><button class="copy">复制</button><span class="sen-cn">希望<span class="hint">［要求］</span>。</span></div>
+        <div class="sen"><span class="sen-no">4</span><span class="sen-en">Your cooperation is highly appreciated.</span><button class="copy">复制</button><span class="sen-cn">非常感谢你的配合。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 语料库 ============ -->
+<section class="sec" id="bank">
+  <div class="sec-head"><div class="seal">拾</div><h2>话题语料库</h2><div class="en">Topic Bank</div></div>
+  <p class="sec-sub">近三年话题：健康生活、家庭教育、科技养老；常考方向：教育、科技、文化、环境、品质。考前把下表过两遍即可。</p>
+
+  <div class="card"><div class="card-head"><h3>高频主题词表</h3></div><div class="card-body">
+    <table>
+      <tr><th style="width:110px">话题方向</th><th>主题词（英文）</th><th>高分搭配</th></tr>
+      <tr><td>教育学习</td><td class="en">education, lifelong learning, critical thinking, well-rounded development</td><td class="en">lay a solid foundation for; combine theory with practice</td></tr>
+      <tr><td>科技 / AI</td><td class="en">artificial intelligence, innovation, digital divide, technological advancement</td><td class="en">the double-edged sword of technology; embrace change rationally</td></tr>
+      <tr><td>健康生活</td><td class="en">physical and mental health, fitness, work-life balance, healthy lifestyle</td><td class="en">attach importance to regular exercise; relieve stress</td></tr>
+      <tr><td>传统文化</td><td class="en">cultural heritage, cultural confidence, traditional values, inheritance</td><td class="en">pass down from generation to generation; carry forward</td></tr>
+      <tr><td>环境保护</td><td class="en">sustainable development, environmental protection, green lifestyle, low-carbon</td><td class="en">live in harmony with nature; reduce carbon footprint</td></tr>
+      <tr><td>个人品质</td><td class="en">perseverance, cooperation, honesty, self-discipline, resilience, gratitude</td><td class="en">win through perseverance; team spirit matters</td></tr>
+      <tr><td>家庭 / 社会</td><td class="en">parenting, role model, aging society, elderly care, sense of community</td><td class="en">set a good example; example is better than precept（身教胜于言传）</td></tr>
+      <tr><td>社会现象</td><td class="en">consumerism, short-video addiction, information overload, fast-paced life</td><td class="en">resist temptation; regain focus and inner peace</td></tr>
+    </table>
+  </div></div>
+
+  <div class="card"><div class="card-head"><h3>进阶亮点句型库（每类背 1 句，穿插使用）</h3></div><div class="card-body">
+    <table>
+      <tr><th style="width:100px">语法点</th><th>句型</th><th style="width:210px">示例</th></tr>
+      <tr><td>倒装</td><td class="en">Only in this way can we ____. / Not until ____ did we ____.</td><td class="en">Not until we lose health do we realize its value.</td></tr>
+      <tr><td>强调</td><td class="en">It is ____ that ____.</td><td class="en">It is through persistent efforts that ordinary people can achieve extraordinary success.</td></tr>
+      <tr><td>虚拟</td><td class="en">It is high time that sb did ____. / Were it not for ____, ____.</td><td class="en">Were it not for technological advances, our life would be far less convenient.</td></tr>
+      <tr><td>非谓语</td><td class="en">Given / Considering ____, ____.</td><td class="en">Considering the pressure of modern life, exercise matters more than ever.</td></tr>
+      <tr><td>拟人</td><td class="en">The past several years have witnessed a dramatic increase in ____. / ____(year) witnessed a sharp rise in ____.</td><td class="en">The past decade has witnessed the rapid spread of smartphones.</td></tr>
+      <tr><td>名词化</td><td class="en">The rapid development of ____ has ____. / The growing popularity of ____ ____.</td><td class="en">The growing popularity of short videos has changed the way we learn.</td></tr>
+      <tr><td>谚语</td><td class="en">—— 尾段或例证段收束用</td><td class="en">Actions speak louder than words. ／ Practice makes perfect. ／ Every coin has two sides. ／ Well begun is half done.</td></tr>
+    </table>
+  </div></div>
+</section>
+
+<!-- ============ 冲刺计划 ============ -->
+<section class="sec" id="plan">
+  <div class="sec-head"><div class="seal">拾壹</div><h2>25 天冲刺计划</h2><div class="en">Final 25 Days</div></div>
+  <p class="sec-sub">每天 45–60 分钟即可。原则：<b>停止学新句型，只用自己最熟的版本</b>，集中背诵 3–5 个高频主题词包。</p>
+
+  <div class="card"><div class="card-body">
+    <table>
+      <tr><th style="width:110px">阶段</th><th style="width:170px">任务</th><th>具体安排</th></tr>
+      <tr><td><b>第 1–3 天</b></td><td>小作文定型</td><td>背熟万能书信 7 句 + 通知 5 句，每天默写 2 遍；限时 18 分钟套写 1 篇小作文真题</td></tr>
+      <tr><td><b>第 4–7 天</b></td><td>大作文总框架 + 图画</td><td>背三段式总图与图画作文基础版；用 2025 真题（身教）套写 1 篇并对照修订</td></tr>
+      <tr><td><b>第 8–10 天</b></td><td><b>图表 + 图文（重点）</b></td><td>背图表数据句型与图文结合首段；用 2026（图表）、2024（图文）真题各套写 1 篇</td></tr>
+      <tr><td><b>第 11–16 天</b></td><td>真题限时训练</td><td>每天 1 篇大作文真题（图画/图表轮流），35 分钟限时；对照模板逐句修订</td></tr>
+      <tr><td><b>第 17–21 天</b></td><td>进阶替换训练</td><td>把已写作文每篇升级 5 个句子（换进阶句）；背亮点句型库 6 类各 1 句</td></tr>
+      <tr><td><b>第 22–25 天</b></td><td>全真模拟</td><td>3 套全真模拟（小作文 18 分钟 + 大作文 35 分钟）；每天默写全部模板 1 遍；浏览话题词表与预测话题</td></tr>
+    </table>
+    <div class="tip"><b>考场贴士：</b>① 发卷后在草稿纸写下"每段功能关键词 + 2–3 个核心句型"，当提示卡用；② 主题词一时想不起，用上位词 + 从句解释（如 perseverance → the quality of never giving up）；③ 大作文至少写到 160 词，宁多勿少；④ 写完留 2 分钟检查：单复数、时态、冠词三件套。</div>
+  </div></div>
+</section>
+
+<!-- ============ 参考来源 ============ -->
+<section class="sec" id="refs">
+  <div class="sec-head"><div class="seal">拾贰</div><h2>参考来源</h2><div class="en">References</div></div>
+  <p class="sec-sub">本手册模板由公开备考资料整理、提炼、自编而成，仅供个人复习使用。</p>
+  <div class="card"><div class="card-body">
+    <ul style="margin:0;padding-left:20px;font-size:.88rem">
+      <li>新东方网《近三年考研英语作文真题盘点（英一/英二分册）》— 真题趋势（图画→图文→图表）</li>
+      <li>新东方网《考研英语作文不会写？图表图画万能句式盘点》— 图画/图表描述句库</li>
+      <li>新东方网《考研英语作文可背诵的3段框架：英语一图画与英语二图表》— 三段式骨架</li>
+      <li>新东方在线《2027考研英语作文万能模板汇总表：一张表查全题型》— 段落功能与应急提示</li>
+      <li>新东方在线《2027考研英语作文万能模板攻略：从搭建到熟练的全流程》— 三阶段训练法</li>
+      <li>潘赟《9步搞定考研英语高分作文》（新东方"九宫格"）— 结构分格思想</li>
+      <li>石雷鹏《30个功能句搞定考研英语作文》— 功能句法</li>
+      <li>谭剑波《考研英语(一)写作考前冲刺万用魔板》— 图表急救句式思路</li>
+      <li>陈曲《考研英语高分作文万能句》— 万能句表达法</li>
+      <li>顾不得（知乎专栏《考研英语作文模板化写作思路》）— 平行展开法·万能角度</li>
+      <li>Monkey老师（B站/公众号）— 小作文"三分归元"与模板统一思路</li>
+      <li>王江涛《考研英语高分写作》— 范文语料参考</li>
+      <li>新东方网《考研写作——漫画+图表复合图写作模板》《3句话搞定材料作文首段》— 图文结合／材料作文框架</li>
+      <li>学信网（chsi.com.cn）考研英语写作句型汇编 — 书信与结尾句式参考</li>
+    </ul>
+  </div></div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <div class="fi">
+    <h4>研墨手札 · 考研英语一作文模板手册（2027）</h4>
+    <div class="src">编制日期：2026-12-01 ｜ 适用考试：2026年12月26日 考研英语一 ｜ 使用方法：Ctrl+P 可打印为 PDF 随身背诵；点击任意句子右侧"复制"可复制英文模板句。</div>
+    <div class="src">提示：本页模板为结构骨架，考场务必替换 <span style="color:#b23a26;font-weight:700">____</span> 槽位内容并融入自己的语言，避免雷同。</div>
+  </div>
+</footer>
+
+<div class="tbar">
+  <button class="tbtn" id="tg-cn" title="隐藏中文翻译，练习回想">译 隐藏中文</button>
+  <button class="tbtn" id="tg-en" title="隐藏英文，默写自测">默 隐藏英文</button>
+  <button class="tbtn" id="btn-print" title="打印 / 导出 PDF">🖨 打印</button>
+  <button class="tbtn" id="btn-top" title="回到顶部">↑ 顶部</button>
+</div>
+<div id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $=function(s){return document.querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* ---------- 基础/进阶切换 ---------- */
+  document.addEventListener("click", function(e){
+    var tab=e.target.closest(".tab");
+    if(tab){
+      var card=tab.closest(".card");
+      var v=tab.getAttribute("data-v");
+      $$(".tab",card).forEach(function(t){t.classList.toggle("on", t===tab)});
+      $$(".panel",card).forEach(function(p){
+        p.classList.toggle("is-hidden", p.getAttribute("data-v")!==v);
+      });
+      return;
+    }
+    var cp=e.target.closest(".copy");
+    if(cp){
+      var en=cp.closest(".sen").querySelector(".sen-en");
+      var txt=en.textContent.replace(/\s+/g," ").trim();
+      copyText(txt);
+    }
+  });
+
+  /* ---------- 复制 ---------- */
+  function toast(msg){
+    var t=$("#toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(t._t); t._t=setTimeout(function(){t.classList.remove("show")},1500);
+  }
+  function copyText(txt){
+    function fb(){
+      var ta=document.createElement("textarea");
+      ta.value=txt; document.body.appendChild(ta); ta.select();
+      try{document.execCommand("copy"); toast("已复制："+txt.slice(0,40)+"…")}
+      catch(err){toast("复制失败，请手动选择")}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(txt).then(function(){toast("已复制："+txt.slice(0,40)+"…")}, fb);
+    } else fb();
+  }
+
+  /* ---------- 隐藏中文 / 隐藏英文 ---------- */
+  var bcn=$("#tg-cn"), ben=$("#tg-en");
+  function sync(btn,cls){
+    btn.classList.toggle("on", document.body.classList.contains(cls));
+    btn.textContent=(btn.id==="tg-cn"?"译":"默")+(btn.classList.contains("on")?" 显示":" 隐藏")+(btn.id==="tg-cn"?"中文":"英文");
+  }
+  bcn.addEventListener("click",function(){document.body.classList.toggle("hide-cn"); sync(bcn,"hide-cn")});
+  ben.addEventListener("click",function(){document.body.classList.toggle("hide-en"); sync(ben,"hide-en")});
+  sync(bcn,"hide-cn"); sync(ben,"hide-en");
+
+  /* ---------- 打印 / 顶部 ---------- */
+  $("#btn-print").addEventListener("click",function(){window.print()});
+  $("#btn-top").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+  window.addEventListener("beforeprint",function(){$$("details.sample").forEach(function(d){d._o=d.open;d.open=true})});
+  window.addEventListener("afterprint",function(){$$("details.sample").forEach(function(d){if(d._o===false)d.open=false})});
+
+  /* ---------- 倒计时 ---------- */
+  var target=new Date("2026-12-26T14:00:00+08:00").getTime();
+  function tick(){
+    var d=target-Date.now();
+    if(d<0)d=0;
+    var day=Math.floor(d/86400000), h=Math.floor(d%86400000/3600000),
+        m=Math.floor(d%3600000/60000), s=Math.floor(d%60000/1000);
+    $("#cd-d").textContent=day; $("#cd-h").textContent=h;
+    $("#cd-m").textContent=m; $("#cd-s").textContent=s;
+  }
+  tick(); setInterval(tick,1000);
+
+  /* ---------- 目录高亮（scrollspy） ---------- */
+  var links=$$(".nav a");
+  var map={};
+  links.forEach(function(a){var id=a.getAttribute("href").slice(1); if($("#"+id)) map[id]=a});
+  var ids=Object.keys(map);
+  function spy(){
+    var pos=window.scrollY+140, cur=ids[0];
+    ids.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos) cur=id;
+    });
+    links.forEach(function(a){a.classList.toggle("on", a.getAttribute("href")==="#"+cur)});
+  }
+  window.addEventListener("scroll",spy,{passive:true});
+  spy();
+})();
+</script>
+</body>
+</html>
